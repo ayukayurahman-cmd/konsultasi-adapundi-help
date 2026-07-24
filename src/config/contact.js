@@ -1,7 +1,7 @@
 export const contactConfig={
-whatsappNumber:"62812312456",
+whatsappNumber:"62822122456",
 whatsappMessage:"Hallo Konsultasi Ada-pundi Saya Memerlukan Bantuan?",
-displayPhone:"0812312456",
+displayPhone:"0822122456",
 serviceName:"Layanan Konsultasi Ada-pundi",
 pageTitle:"Pusat Layanan Bantuan Konsultasi Ada-pundi",
 pageSubtitle:"Informasi bantuan umum, pembayaran, akun, dan konsultasi layanan.",
